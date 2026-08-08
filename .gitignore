@@ -1,0 +1,14 @@
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated PCAP test outputs
+output_*.pcap
+test_dpi.pcap
+
+# OS & IDE metadata
+.DS_Store
+.vscode/
+.idea/
